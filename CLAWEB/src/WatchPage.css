@@ -1,0 +1,166 @@
+.watch-container {
+  display: flex;
+  padding: 20px;
+  background: #0f0f0f;
+  color: white;
+ 
+}
+
+/* LEFT SIDE */
+.watch-left {
+  width: 70%;
+  padding-right: 20px;
+}
+
+.watch-video {
+  width: 180%;
+  height: 550px;
+  border-radius: 10px;
+}
+
+.video-title {
+  margin: 15px 0;
+  font-size: 24px;
+}
+
+.actions {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.actions button {
+  background: #222;
+  border: none;
+  padding: 8px 14px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.actions button:hover {
+  background: #333;
+}
+
+/* Channel box */
+
+.channel-box {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: #1a1a1a;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.channel-pic {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.channel-name {
+  margin: 0;
+}
+
+.subs {
+  margin: 0;
+  font-size: 14px;
+  color: #aaa;
+}
+
+.sub-btn {
+  margin-left: auto;
+  background: red;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.sub-btn.subscribed {
+  background: #444;  /* gray */
+  color: #ddd;
+}
+
+/* Comments */
+.comments-section {
+  background: #1a1a1a;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.comments-section textarea {
+  width: 100%;
+  height: 70px;
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #333;
+  color: white;
+}
+
+.comment-item {
+  padding: 10px 0;
+  border-bottom: 1px solid #333;
+}
+
+/* RIGHT SIDE – Recommendations */
+.watch-right {
+  width: 32%;
+  padding: 15px;
+  overflow-y: auto;
+  height: 100vh;
+}
+
+.recommend-card {
+  margin-bottom: 20px;
+}
+
+.recommend-video {
+  width: 100%;
+  height: 160px;
+  border-radius: 10px;
+  border: none;
+}
+
+.recommend-text {
+  margin-top: 8px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+
+/* Video not found */
+.not-found {
+  padding: 50px;
+  text-align: center;
+  color: white;
+}
+
+.btn {
+  background: #333;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  margin-right: 10px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #444;
+}
+
+.active-like {
+  background:#7217c2 !important; /* blue */
+}
+
+.active-dislike {
+  background: #ff4444 !important; /* red */
+}

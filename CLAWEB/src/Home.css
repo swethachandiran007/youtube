@@ -1,0 +1,224 @@
+/* Home.css */
+
+body {
+  margin: 0;
+  font-family: "Arial", sans-serif;
+  background-color: #000000; /* Dark background */
+  color: #fff; /* Default text color */
+}
+
+/* Top Navigation Bar */
+.top-nav {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background-color: #9B0EF1; /* Primary purple */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+.logo-img {
+  height: 40px;
+  border-radius: 20px;
+}
+
+.logo{
+    border-radius: 40px;
+}
+
+.search-bar {
+  flex: 2;
+  margin: 0 20px;
+  padding: 8px 12px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+}
+
+.search-img{
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  border-radius: 30px;
+}
+
+.button-s{
+  width: 45px;
+  height: 40px;
+  border: none;
+  background: #2a2a2a;
+  border-radius: 0 10px 10px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.button-s:hover{
+  background: #5a00a3; 
+}
+
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.profile-pic {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+}
+
+/* Main Content Layout */
+.main-content {
+  display: flex;
+  flex: 1;
+  width: 100%;
+  overflow-y: auto;
+}
+
+/* Sidebar Menu */
+.sidebar {
+  width: 200px;
+  background-color: #1a1a1a; /* Dark gray for contrast */
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.menu-item {
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: background-color 0.2s;
+}
+
+.menu-item:hover {
+  background-color: #ab56e0;
+  color: #fff;
+}
+
+/* Video Grid */
+.video-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  overflow-y: auto;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+
+.video-card {
+  background-color: #1a1a1a;
+  padding: 10px;
+  border-radius: 10px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.video-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 10px rgba(155, 14, 241, 0.5);
+}
+
+.video-frame {
+  width: 100%;
+  height: 180px;
+  border-radius: 10px;
+  border: none;
+}
+
+.video-card h4 {
+  margin: 10px 0 0 0;
+  font-size: 16px;
+  color: #fff;
+}
+
+/* Scrollbar Styling */
+.video-grid::-webkit-scrollbar {
+  width: 8px;
+ 
+}
+
+.video-grid::-webkit-scrollbar-thumb {
+  background-color: #9B0EF1;
+  border-radius: 4px;
+}
+
+/* Sidebar menu items */
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  color: #fff;
+  
+}
+
+/* Hover effect */
+.menu-item:hover {
+  background-color: #9B0EF1; /* Claweb purple */
+}
+
+/* Active menu item */
+.menu-item.active {
+  background-color: #9B0EF1; /* same as hover */
+  font-weight: bold;
+}
+.menu-icon {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+  margin-right: 10px;
+  border-radius: 20px;
+}
+
+.search-bar input:focus {
+  box-shadow: 0 0 10px #a78bfa;
+  border-radius: 10px;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.search-bar input {
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+.search-bar button {
+  background: #333;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.search-bar button:hover {
+  background: #555;
+}
+
+.home-container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
